@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906472895810",
+    "project_id": "diu-mart",
+    "storage_bucket": "diu-mart.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906472895810:android:69060f50d0e7d241f684db",
+        "android_client_info": {
+          "package_name": "bd.edu.diu.diu_mart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgcSdXicUHstEXjicBMSokuGy5tsia4gs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
